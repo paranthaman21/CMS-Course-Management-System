@@ -53,11 +53,8 @@ npm run lint  # Run Oxlint
 npm run build # Create production bundle in dist/
 ```
 
-## Documentation
-Full product, design, architecture, data model, and QA specifications are available in [`docs/`](./docs).
-
 ## Scope Note
 This is a frontend-only prototype. It does not include backend APIs, authentication, or multi-user synchronization; LocalStorage is used for client-side persistence.
 
 ## Author
-Paranthaman
+Paranthaman.V
